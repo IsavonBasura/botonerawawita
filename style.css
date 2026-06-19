@@ -1,0 +1,108 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  background: #111;
+  color: white;
+}
+
+button {
+  padding: 15px;
+  margin: 10px;
+  font-size: 18px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 20px;
+}
+
+.sound-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.button-with-delete {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.sound-btn {
+  background: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%);
+  color: white;
+  font-size: 14px;
+  width: 80px;
+  height: 80px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 15px rgba(46, 204, 113, 0.4), inset -2px -2px 5px rgba(0, 0, 0, 0.2);
+  font-weight: bold;
+  text-align: center;
+  word-wrap: break-word;
+  overflow: hidden;
+}
+
+.sound-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 20px rgba(46, 204, 113, 0.6), inset -2px -2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.sound-btn:active {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(46, 204, 113, 0.4), inset 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.sound-label {
+  text-align: center;
+  font-size: 14px;
+  color: white;
+  max-width: 100px;
+  word-break: break-word;
+  font-weight: 500;
+}
+
+.sound-container {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  justify-content: center;
+}
+
+.delete-btn {
+  background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+  color: white;
+  padding: 0;
+  margin: 0;
+  font-size: 16px;
+  cursor: pointer;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 15px rgba(231, 76, 60, 0.4), inset -2px -2px 5px rgba(0, 0, 0, 0.2);
+  position: absolute;
+  right: -20px;
+  top: -5px;
+}
+
+.delete-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 20px rgba(231, 76, 60, 0.6), inset -2px -2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.delete-btn:active {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(231, 76, 60, 0.4), inset 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
